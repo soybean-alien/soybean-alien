@@ -5,29 +5,3 @@ Output-token counts come from Quotalis (https://github.com/soybean-alien/Quotali
 Type: Jost (https://github.com/indestructible-type/Jost) and Poiret One (https://github.com/alexeiva/poiretone), SIL Open Font License.
 Tool icons: Skill Icons (https://github.com/tandpfun/skill-icons), MIT, and Microsoft's WinUI logo.
 -->
-
-## Declaration of GenAI usage
-
-All ideas and decisions steered by soybean_alien in cooperation with:
-
-### Claude Opus 5.5
-
-- **Project grid:** two columns with app icons, stacks & the emblem beside the name
-- **Prototype section:** the Constellation icon, stack & description layout
-- **Publishing:** the private source & public card split
-- **Costs:** the estimated API cost on the token card
-
-### Claude Fable 5.2
-
-- **Card:** the first design, wordmark, charcoal colors & contribution heatmap
-- **Token counts:** the sync from Quotalis & the output-only total
-- **Links:** clickable strips to each project's page
-- **Phone:** the one-column layout for narrow screens
-- **Icons:** each project's tools as small icons
-
-### Claude Opus 5.6
-
-- **Project line-up:** new projects, icons, descriptions, platforms & page links
-- **Token legend:** Gemini, current model names & the lifetime cost
-- **Daily sync:** retries for locked files & an error log
-- **Declaration:** this section, added to every redraw
